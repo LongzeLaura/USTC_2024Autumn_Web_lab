@@ -1,0 +1,106 @@
+.
+├── Task1&2&3
+│   ├── final_1
+│   │   └── gen_kg_final_1.py                               # 第1跳的KG生成脚本
+│   ├── final_2
+│   │   └── gen_kg_final_2.py                               # 第2跳的KG生成脚本
+│   ├── gen1_1.py                                           # 第1跳生成脚本
+│   ├── gen_2.py                                            # 第2跳生成脚本
+│   ├── part1.assets
+│   │   ├── 8b198c3420452e10025676dbcc89e6f.png
+│   │   ├── 90876419054fef382f3d1346e75e2cf.png
+│   │   ├── baa1f281c8d8087863d171cf9b91c45.png
+│   │   └── image-20241210120242089.png
+│   └── part1.md                                             # Markdown文件，包含Task1&2&3说明文档
+├── Task4&5
+│   ├── baseline
+│   │   ├── .DS_Store
+│   │   ├── data
+│   │   │   └── Douban
+│   │   │       ├── kg_final.txt             # 第1跳的KG最终文件
+│   │   │       ├── kg_final_2.txt           # 第2跳的KG最终文件
+│   │   │       ├── test.txt
+│   │   │       └── train.txt
+│   │   ├── data_loader
+│   │   │   ├── __pycache__
+│   │   │   │   ├── loader_Embedding_based.cpython-39.pyc
+│   │   │   │   ├── loader_KG_free.cpython-39.pyc
+│   │   │   │   └── loader_base.cpython-39.pyc
+│   │   │   ├── loader_Embedding_based.py
+│   │   │   ├── loader_KG_free.py
+│   │   │   └── loader_base.py
+│   │   ├── eval_gh.py                        # 评估指标绘图程序
+│   │   ├── main_Embedding_based.py
+│   │   ├── main_KG_free.py
+│   │   ├── model
+│   │   │   ├── Embedding_based.py
+│   │   │   ├── KG_free.py
+│   │   │   └── __pycache__
+│   │   │       ├── Embedding_based.cpython-39.pyc
+│   │   │       └── KG_free.cpython-39.pyc
+│   │   ├── my_parser
+│   │   │   ├── __init__.py
+│   │   │   ├── __pycache__
+│   │   │   │   ├── __init__.cpython-39.pyc
+│   │   │   │   ├── parser_Embedding_based.cpython-39.pyc
+│   │   │   │   └── parser_KG_free.cpython-39.pyc
+│   │   │   ├── parser_Embedding_based.py
+│   │   │   └── parser_KG_free.py
+│   │   ├── trained_model                               # 训练好的模型与日志文件，为精简大多已删去，只保留表现最好的模型
+│   │   │   └── Douban
+│   │   │       ├── Embedding_based
+│   │   │       │   ├── dim32_lr0.001_l20.0001_TransE
+│   │   │       │   │   ├── cf_scores.npy
+│   │   │       │   │   ├── log0.log
+│   │   │       │   │   ├── metrics.tsv
+│   │   │       │   │   └── model0_epoch30.pth
+│   │   │       │   └── dim32_lr0.001_l20.0001_TransR
+│   │   │       │       ├── log0.log
+│   │   │       │       ├── log2.log
+│   │   │       │       ├── log4.log
+│   │   │       │       ├── model0_epoch30.pth
+│   │   │       │       ├── model2_epoch20.pth
+│   │   │       │       └── model4_epoch40.pth
+│   │   │       └── KG_free
+│   │   │           └── dim32_lr0.001_l20.0001
+│   │   │               ├── log0.log
+│   │   │               ├── metrics0.tsv
+│   │   │               └── model0_epoch40.pth
+│   │   └── utils
+│   │       ├── __pycache__
+│   │       │   ├── log_helper.cpython-39.pyc
+│   │       │   ├── metrics.cpython-39.pyc
+│   │       │   └── model_helper.cpython-39.pyc
+│   │       ├── log_helper.py
+│   │       ├── metrics.py
+│   │       └── model_helper.py
+│   └── rp
+│       ├── asset
+│       │   ├── ndcg_over_epochs-1.png
+│       │   ├── ndcg_over_epochs-2.png
+│       │   ├── ndcg_over_epochs.png
+│       │   ├── recall_over_epochs-1.png
+│       │   ├── recall_over_epochs-2.png
+│       │   └── recall_over_epochs.png
+│       ├── rp.md                           # Markdown文件，包含Task4&5说明文档或实验描述
+│       └── rp.pdf
+└── report
+    ├── asset                               # 报告中用到的图像
+    │   ├── 8b198c3420452e10025676dbcc89e6f.png
+    │   ├── 90876419054fef382f3d1346e75e2cf.png
+    │   ├── baa1f281c8d8087863d171cf9b91c45.png
+    │   ├── image-20241210120242089.png
+    │   ├── ndcg_multi_TransE.png
+    │   ├── ndcg_multi_TransR.png
+    │   ├── ndcg_multi_TransR_2jump.png
+    │   ├── ndcg_over_epochs-1.png
+    │   ├── ndcg_over_epochs-2.png
+    │   ├── ndcg_over_epochs.png
+    │   ├── recall_multi_TransE.png
+    │   ├── recall_multi_TransR.png
+    │   ├── recall_multi_TransR_2jump.png
+    │   ├── recall_over_epochs-1.png
+    │   ├── recall_over_epochs-2.png
+    │   └── recall_over_epochs.png
+    ├── report.md                           # 报告markdown版本
+    └── report.pdf                          # 报告pdf版本
